@@ -1,0 +1,25 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+**/bin/
+**/obj/
+
+# NuGet
+packages/
+
+# Database
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
